@@ -1,0 +1,33 @@
+{
+  "name": "unitex",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "Pokémon UNITE OCR-based player data management, TrueSkill-style rating and team balancing (Node.js / JavaScript)",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "test": "node --test \"tests/*.test.js\" \"scripts/api-test/node-tests/*.test.mjs\"",
+    "test:ocr": "node --test tests/ocr-normalizer.test.js",
+    "test:ocr:browser": "node tests/ocr/browser-ocr.spec.mjs",
+    "test:match:ocr:browser": "node tests/match-ocr-browser.test.mjs",
+    "test:match:uniteapi:browser": "node tests/uniteapi-match-ocr-browser.test.mjs",
+    "ocr:setup": "node scripts/fetch-ocr-models.mjs",
+    "test:uniteapi": "node scripts/api-test/test-uniteapi.mjs",
+    "test:unitedb": "node scripts/api-test/test-unitedb.mjs",
+    "start:web": "node app/index.js",
+    "start:bot": "node bot/index.js",
+    "deploy:commands": "node bot/deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "express": "^5.2.1",
+    "openskill": "^5.0.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}

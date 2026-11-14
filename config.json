@@ -1,0 +1,7 @@
+{
+  "discord": {
+    "guildId": "123456789012345678",
+    "lobbyVoiceChannelId": "234567890123456789",
+    "temporaryVoiceCategoryId": "345678901234567890"
+  }
+}

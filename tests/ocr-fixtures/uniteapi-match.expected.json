@@ -1,0 +1,18 @@
+{
+  "description": "UniteAPI Match Details single-image fixture",
+  "screenType": "unite-api",
+  "winner": "right",
+  "teamScores": { "left": "56", "right": "654" },
+  "players": [
+    { "side": "left", "slot": 1, "name": "テストプレイヤー7", "level": "11", "score": "49", "kos": "0", "assists": "0", "damageDealt": "15.2k", "damageTaken": "55.0k", "healing": "13.8k" },
+    { "side": "left", "slot": 2, "name": "テストプレイヤー5", "level": "11", "score": "0", "kos": "0", "assists": "0", "damageDealt": "35.5k", "damageTaken": "42.7k", "healing": "1.6k" },
+    { "side": "left", "slot": 3, "name": "テストプレイヤー6", "level": "11", "score": "7", "kos": "0", "assists": "0", "damageDealt": "25.0k", "damageTaken": "66.8k", "healing": "15.8k" },
+    { "side": "left", "slot": 4, "name": "テストプレイヤー2", "level": "11", "score": "0", "kos": "0", "assists": "0", "damageDealt": "21.3k", "damageTaken": "74.0k", "healing": "13.2k" },
+    { "side": "left", "slot": 5, "name": "テストプレイヤー1", "level": "12", "score": "0", "kos": "0", "assists": "0", "damageDealt": "39.8k", "damageTaken": "72.5k", "healing": "12.9k" },
+    { "side": "right", "slot": 1, "name": "テストプレイヤー8", "level": "14", "score": "138", "kos": "5", "assists": "20", "damageDealt": "68.3k", "damageTaken": "81.8k", "healing": "74.8k" },
+    { "side": "right", "slot": 2, "name": "テストプレイヤー10", "level": "15", "score": "208", "kos": "13", "assists": "12", "damageDealt": "98.3k", "damageTaken": "7.0k", "healing": "7.4k" },
+    { "side": "right", "slot": 3, "name": "テストプレイヤー4", "level": "14", "score": "71", "kos": "3", "assists": "23", "damageDealt": "36.0k", "damageTaken": "15.2k", "healing": "42.5k" },
+    { "side": "right", "slot": 4, "name": "テストプレイヤー9", "level": "14", "score": "84", "kos": "7", "assists": "14", "damageDealt": "52.2k", "damageTaken": "1.8k", "healing": "1.1k" },
+    { "side": "right", "slot": 5, "name": "テストプレイヤー11", "level": "14", "score": "93", "kos": "11", "assists": "9", "damageDealt": "56.2k", "damageTaken": "31.0k", "healing": "7.5k" }
+  ]
+}

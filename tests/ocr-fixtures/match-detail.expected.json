@@ -1,0 +1,18 @@
+{
+  "description": "Pokémon UNITE result Detail tab fixture",
+  "screenType": "detail",
+  "winner": "left",
+  "teamScores": { "left": "241", "right": "40" },
+  "players": [
+    { "side": "left", "slot": 1, "name": "テストプレイヤー0", "level": "14", "score": "241", "kos": "10", "assists": "3", "performance": "91" },
+    { "side": "left", "slot": 2, "name": "トレーナー1", "level": "14", "score": "0", "kos": "2", "assists": "5", "performance": "55" },
+    { "side": "left", "slot": 3, "name": "トレーナー2", "level": "15", "score": "0", "kos": "3", "assists": "0", "performance": "44" },
+    { "side": "left", "slot": 4, "name": "トレーナー3", "level": "13", "score": "0", "kos": "5", "assists": "4", "performance": "64" },
+    { "side": "left", "slot": 5, "name": "トレーナー4", "level": "14", "score": "0", "kos": "6", "assists": "2", "performance": "55" },
+    { "side": "right", "slot": 1, "name": "トレーナー5", "level": "15", "score": "0", "kos": "8", "assists": "6", "performance": "57" },
+    { "side": "right", "slot": 2, "name": "トレーナー6", "level": "15", "score": "0", "kos": "7", "assists": "4", "performance": "60" },
+    { "side": "right", "slot": 3, "name": "トレーナー7", "level": "15", "score": "0", "kos": "10", "assists": "1", "performance": "50" },
+    { "side": "right", "slot": 4, "name": "トレーナー8", "level": "15", "score": "0", "kos": "6", "assists": "4", "performance": "57" },
+    { "side": "right", "slot": 5, "name": "トレーナー9", "level": "15", "score": "0", "kos": "4", "assists": "7", "performance": "52" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "fixture": "sample02.png",
+  "description": "Master 527MP プロフィール",
+  "imageSize": null,
+  "screen": {
+    "type": "uniteapi-profile",
+    "selectors": { "tab": "Season", "scope": "All" }
+  },
+  "expected": {
+    "profile": {
+      "name": "テストプレイヤー2",
+      "guild": null,
+      "uid": "#TEST002",
+      "favoritePokemon": "Venusaur",
+      "rankText": "Master",
+      "rankTier": "Master",
+      "rankClass": null,
+      "rankPoints": 527
+    },
+    "summary": {
+      "winRate": 52.2,
+      "mvpRate": 8.7,
+      "battles": 253,
+      "wins": 132,
+      "losses": 121,
+      "mvps": 22,
+      "knockouts": 1053,
+      "score": 13868,
+      "streakCurrent": 0,
+      "streakLoss": 1,
+      "streakBest": 9
+    },
+    "seasonPokemon": [],
+    "seasonPokemonAggregate": null,
+    "matchHistory": []
+  },
+  "notes": {
+    "imageSize": "実画像配置時に埋める(基準: 1905x1976 フルページスクリーンショット)",
+    "rankPoints": "Masterはポイント表記(MP)のため rankPoints を検証。rankClassは画面に存在しないのでnull(null許容比較)",
+    "seasonPokemon": "実画像未撮影のため不明。空配列で定義し、撮影後に実測値を埋める(specはexpected配列が非空の時のみ比較する)",
+    "matchHistory": "未撮影。空配列で定義し、撮影後に実測値を埋める(specはexpected配列が非空の時のみ比較する)"
+  }
+}

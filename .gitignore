@@ -1,0 +1,35 @@
+# Node.js
+node_modules/
+
+# 実験出力(APIレスポンス等)
+scripts/api-test/output/
+
+# 環境変数・秘密情報
+.env
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# DB
+data/*.sqlite3
+data/*.sqlite3-*
+*.db
+
+# Team Builder runtime state (local UI only)
+data/team-builder-state.json
+data/team-builder-state.json.tmp
+
+# ブラウザOCR資産(モデル/ORTランタイム): scripts/fetch-ocr-models.mjs で取得
+app/public/ocr/models/
+app/public/ocr/ort/
+
+# OCR fixture画像(個人情報を含むためリポジトリへコミットしない。
+# expected JSONとREADMEはコミットする)
+tests/ocr-fixtures/*.png
+tests/ocr-fixtures/*.jpg
+tests/ocr-fixtures/*.jpeg
+tests/ocr-fixtures/*.webp

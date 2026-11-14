@@ -1,0 +1,18 @@
+{
+  "description": "Pokémon UNITE result Battle Data tab fixture",
+  "screenType": "battle-data",
+  "winner": "left",
+  "teamScores": { "left": "241", "right": "40" },
+  "players": [
+    { "side": "left", "slot": 1, "name": "テストプレイヤー0", "level": "14", "damageDealt": "73621", "damageDealtPct": "32.1%", "damageTaken": "68620", "damageTakenPct": "24.2%", "healing": "36738", "healingPct": "41.9%" },
+    { "side": "left", "slot": 2, "name": "トレーナー1", "level": "14", "damageDealt": "41280", "damageDealtPct": "18%", "damageTaken": "62579", "damageTakenPct": "22.1%", "healing": "20637", "healingPct": "23.5%" },
+    { "side": "left", "slot": 3, "name": "トレーナー2", "level": "15", "damageDealt": "29295", "damageDealtPct": "12.7%", "damageTaken": "34569", "damageTakenPct": "12.2%", "healing": "16609", "healingPct": "18.9%" },
+    { "side": "left", "slot": 4, "name": "トレーナー3", "level": "13", "damageDealt": "44437", "damageDealtPct": "19.4%", "damageTaken": "59569", "damageTakenPct": "21%", "healing": "3725", "healingPct": "4.2%" },
+    { "side": "left", "slot": 5, "name": "トレーナー4", "level": "14", "damageDealt": "40407", "damageDealtPct": "17.6%", "damageTaken": "57405", "damageTakenPct": "20.3%", "healing": "9876", "healingPct": "11.2%" },
+    { "side": "right", "slot": 1, "name": "トレーナー5", "level": "15", "damageDealt": "68551", "damageDealtPct": "24.2%", "damageTaken": "46951", "damageTakenPct": "20.4%", "healing": "9299", "healingPct": "16.1%" },
+    { "side": "right", "slot": 2, "name": "トレーナー6", "level": "15", "damageDealt": "68228", "damageDealtPct": "24.1%", "damageTaken": "46732", "damageTakenPct": "20.4%", "healing": "2953", "healingPct": "5.1%" },
+    { "side": "right", "slot": 3, "name": "トレーナー7", "level": "15", "damageDealt": "60090", "damageDealtPct": "21.2%", "damageTaken": "43178", "damageTakenPct": "18.8%", "healing": "20371", "healingPct": "35.4%" },
+    { "side": "right", "slot": 4, "name": "トレーナー8", "level": "15", "damageDealt": "44621", "damageDealtPct": "15.7%", "damageTaken": "47310", "damageTakenPct": "20.6%", "healing": "18374", "healingPct": "31.9%" },
+    { "side": "right", "slot": 5, "name": "トレーナー9", "level": "15", "damageDealt": "41252", "damageDealtPct": "14.5%", "damageTaken": "44869", "damageTakenPct": "19.5%", "healing": "6474", "healingPct": "11.2%" }
+  ]
+}

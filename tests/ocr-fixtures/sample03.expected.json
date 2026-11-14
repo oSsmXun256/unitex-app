@@ -1,0 +1,44 @@
+{
+  "fixture": "sample03.png",
+  "description": "Legend 3004MP プロフィール",
+  "imageSize": null,
+  "screen": {
+    "type": "uniteapi-profile",
+    "selectors": { "tab": "Season", "scope": "All" }
+  },
+  "expected": {
+    "profile": {
+      "name": "テストプレイヤー3",
+      "guild": "テストギルド2",
+      "uid": "#TEST003",
+      "favoritePokemon": "Alolan Raichu",
+      "rankText": "Legend",
+      "rankTier": "Legend",
+      "rankClass": null,
+      "rankPoints": 3004
+    },
+    "summary": {
+      "winRate": 73.7,
+      "mvpRate": 42.7,
+      "battles": 262,
+      "wins": 193,
+      "losses": 69,
+      "mvps": 112,
+      "knockouts": 1924,
+      "score": 26201,
+      "streakCurrent": 7,
+      "streakLoss": 0,
+      "streakBest": 15
+    },
+    "seasonPokemon": [],
+    "seasonPokemonAggregate": null,
+    "matchHistory": []
+  },
+  "notes": {
+    "imageSize": "実画像配置時に埋める(基準: 1905x1976 フルページスクリーンショット)",
+    "rank": "'33x Master' 行は現在ランクではない — OCR誤認禁止の回帰対象。rankText/rankTier は 'Legend' 以外を返してはならない",
+    "rankPoints": "Legendもポイント表記(MP)のため rankPoints を検証。rankClassは画面に存在しないのでnull(null許容比較)",
+    "seasonPokemon": "実画像未撮影のため不明。空配列で定義し、撮影後に実測値を埋める(specはexpected配列が非空の時のみ比較する)",
+    "matchHistory": "未撮影。空配列で定義し、撮影後に実測値を埋める(specはexpected配列が非空の時のみ比較する)"
+  }
+}
