@@ -1,7 +1,10 @@
-# scripts/api-test
+# UniteX · 外部 API の調査記録
 
-Pokémon UNITE のデータ取得可否を検証する**過去の調査用スクリプト**(本番コードではない)。
-結論は `docs/api-research.md`: UniteXの本番データ取得はOCRベースであり、これらは不使用。
+Pokémon UNITE のプレイヤー情報を取得できるか調べた際のスクリプトです。現在の入力には OCR を使うため、通常の運用で実行する必要はありません。
+
+[調査結果](../../docs/api-research.md)
+
+[UniteX のセットアップ](../../README.md#セットアップ)
 
 ## 内容
 
