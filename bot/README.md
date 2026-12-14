@@ -1,6 +1,8 @@
-# bot/
+# UniteX · Discord Bot
 
-Discord Bot(discord.js v14、Node.js)。大会・身内戦支援。
+大会や身内戦で使う Discord Bot です。discord.js v14 と Node.js で動作します。
+
+[UniteX のセットアップ](../README.md#セットアップ)
 
 ## コマンド
 

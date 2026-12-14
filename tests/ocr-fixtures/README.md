@@ -1,6 +1,8 @@
-# OCR fixtures
+# UniteX · スクリーンショット OCR の評価データ
 
-UniteX Web スクリーンショットOCRの評価用fixture。
+Web 管理画面の読み取り結果を期待値と比較するためのデータです。画像は個人情報を含むため Git の管理対象外です。
+
+[UniteX のセットアップ](../../README.md#セットアップ)
 
 ## 構成
 

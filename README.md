@@ -1,13 +1,16 @@
 # UniteX
 
-Pokémon UNITE 向けプレイヤーデータ管理・独自レート・チーム編成支援システム。
+Pokémon UNITE の試合データを管理し、TrueSkill 系の独自レートを使ってチームを分けるツールです。
 
-OCRで読み取ったゲーム内スタッツをWebページからまとめて登録し、TrueSkill系の独自レートを持ち、
-Web管理画面でチーム分けを行い、Discord Botでプレイヤー連携・参照を行う。
+1. [Web 管理画面](app/README.md) にスクリーンショットを読み込み、OCR の結果を確認・修正して登録します。
+2. Web 画面で登録したプレイヤーをチームに分けます。
+3. [Discord Bot](bot/README.md) でアカウントを連携し、戦績やレートを確認します。
+
+[セットアップ](#セットアップ) · [共通ロジック](core/README.md) · [OCR のテストデータ](tests/ocr-fixtures/README.md)
 
 ## 特徴
 
-- **Node.js + JavaScript 完全統一**(TypeScript / Python 不使用)
+- Web、Bot、共通処理はいずれも Node.js と JavaScript で実装
 - **OCR入力前提**: プレイヤー情報はゲーム画面のスクリーンショット → OCR → Web入力ページから登録
 - **複数人まとめ入力**: フォーム行追加 + スクリーンショットOCR → プレビュー → 修正 → 登録
 - **OCR誤認識対策バリデーション**: `I700→1700`, `Legemd→Legend` 等の確実な修正は警告付きで自動適用、曖昧値はエラー/提案で人間が判断

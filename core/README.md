@@ -1,6 +1,8 @@
-# core/
+# UniteX · 共通ロジック
 
-UniteX 共通ロジック(bot / app から利用される)。すべて JavaScript(Node.js)。
+Web 管理画面と Discord Bot が共有する Node.js のモジュールです。入力の検証やレート計算を JavaScript で実装しています。
+
+[UniteX のセットアップ](../README.md#セットアップ)
 
 ## モジュール
 
