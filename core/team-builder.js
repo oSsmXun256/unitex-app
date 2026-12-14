@@ -1209,9 +1209,10 @@ function enumerateExact(players, sizes, ctx, cache = null) {
   const cacheGroups = cache ? new Uint16Array(cacheCapacity * players.length) : null;
   const cacheSignatures = cache ? [] : null;
   let cacheCount = 0;
-  const playerIndexByKey = cache
-    ? new Map(players.map((player, index) => [player.key, index]))
-    : null;
+  const playerIndexByKey = cache ? new Map() : null;
+  if (playerIndexByKey) {
+    for (let i = 0; i < players.length; i += 1) playerIndexByKey.set(players[i].key, i);
+  }
 
   // Running-band insertion for ONE newcomer whose running minimum is
   // `runningMin`: prune retained members outside min(runningMin,
