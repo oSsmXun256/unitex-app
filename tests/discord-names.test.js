@@ -33,3 +33,28 @@ test('Bot経由のDiscord名同期はIDに紐づくplayersへキャッシュす�
   assert.equal(cacheDiscordName(db, '200000000000000001', 'DiscordName'), false);
   db.close();
 });
+
+test('メンバー取得失敗時は以前の名前を保ち、他のメンバーの同期を続ける', async (t) => {
+  const db = openDatabase(':memory:');
+  t.after(() => db.close());
+  const unavailable = '200000000000000011';
+  const available = '200000000000000012';
+  for (const [id, name] of [[unavailable, 'First'], [available, 'Second']]) {
+    registerEntry(db, validateEntry({ name, discordUserId: id }), { action: 'create' }, {});
+  }
+  cacheDiscordName(db, unavailable, 'Cached');
+  const lookups = [];
+  const warnings = [];
+  const updated = await syncDiscordNames(db, { members: { async fetch(id) {
+    lookups.push(id);
+    if (id === unavailable) throw new Error('offline fixture: unavailable');
+    return { displayName: 'Fresh' };
+  } } }, { warn: message => warnings.push(message) });
+
+  assert.deepEqual(lookups.sort(), [unavailable, available]);
+  assert.equal(updated, 1);
+  const read = db.prepare('SELECT discord_name FROM players WHERE discord_user_id = ?');
+  assert.equal(read.get(unavailable).discord_name, 'Cached');
+  assert.equal(read.get(available).discord_name, 'Fresh');
+  assert.equal(warnings.length, 1);
+});
